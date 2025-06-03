@@ -1,5 +1,42 @@
 Welcome to the ai-codereview wiki!
 
+## Project Name: "CodeGuard AI - Intelligent Code Review & Security Assistant"
+
+### What It Does
+An AI-powered code review platform that automatically analyzes pull requests, detects security vulnerabilities, suggests improvements, and generates comprehensive documentation. It combines multiple AI tasks to provide a complete developer productivity solution.
+
+### Real-World Problem It Solves
+- **Manual code reviews are time-consuming** and often miss subtle security issues
+- **Documentation debt** accumulates as teams rush to ship features
+- **Security vulnerabilities** are expensive to fix in production
+- **Knowledge transfer** is difficult when senior developers leave
+
+### Key Hugging Face Tasks Integrated
+1. **Text Classification** - Categorize code issues (security, performance, style)
+2. **Text Generation** - Auto-generate code documentation and commit messages
+3. **Question Answering** - Answer developer questions about codebase
+4. **Text-to-Text Generation** - Suggest code improvements and refactoring
+5. **Fill-Mask** - Predict missing code patterns and suggest completions
+
+### Technical Architecture
+
+**Backend (Python):**
+```
+├── Code Analysis Engine (AST parsing + HuggingFace models)
+├── Security Scanner (SAST integration + AI classification)
+├── Documentation Generator (Text generation models)
+├── Knowledge Base (Vector embeddings + Question Answering)
+└── API Gateway (Rate limiting, auth, webhooks)
+```
+
+**Frontend (React JavaScript):**
+```
+├── Dashboard (Review metrics, trends)
+├── PR Integration (GitHub webhooks)
+├── Interactive Code Viewer
+└── Chat Interface (Ask questions about code)
+```
+
 Here's the complete AI-CodeReview project structure with all files and directories:
 
 ```
