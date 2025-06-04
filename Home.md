@@ -1,6 +1,6 @@
 Welcome to the ai-codereview wiki!
 
-## Project Name: "CodeGuard AI - Intelligent Code Review & Security Assistant"
+## Project Name: "AI Code Review- Intelligent Code Review & Security Assistant"
 
 ### What It Does
 An AI-powered code review platform that automatically analyzes pull requests, detects security vulnerabilities, suggests improvements, and generates comprehensive documentation. It combines multiple AI tasks to provide a complete developer productivity solution.
@@ -37,7 +37,7 @@ An AI-powered code review platform that automatically analyzes pull requests, de
 └── Chat Interface (Ask questions about code)
 ```
 
-Here's the complete AI-CodeReview project structure with all files and directories:
+AI-CodeReview project structure with all files and directories:
 
 ```
 ai-codereview/
